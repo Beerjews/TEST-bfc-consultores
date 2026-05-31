@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232.67 139.91">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-2 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-3 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-4 {
+        font-size: 37.33px;
+      }
+
+      .cls-4, .cls-5 {
+        fill: #fff;
+        font-family: Loew-Bold, Loew;
+        font-weight: 700;
+      }
+
+      .cls-5 {
+        font-size: 107.42px;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <text class="cls-4" transform="translate(7.48 129.31)"><tspan x="0" y="0">consul</tspan><tspan class="cls-1" x="124.28" y="0">t</tspan><tspan x="139.81" y="0">o</tspan><tspan class="cls-2" x="164.42" y="0">r</tspan><tspan x="179.5" y="0">es</tspan></text>
+    <text class="cls-5" transform="translate(0 91.31)"><tspan x="0" y="0">B</tspan><tspan class="cls-3" x="80.78" y="0">F</tspan><tspan x="149.32" y="0">C</tspan></text>
+  </g>
+</svg>

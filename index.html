@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BFC Consultora — Consultoría operacional especializada en transporte minero e industrial. Experiencia real en terreno. I Región, Chile." />
+  <meta name="keywords" content="consultoría transporte minero Chile, auditoría operacional, KPI transporte, gestión contratos mineros, capacitación líneas de mando, licitaciones mineras" />
+  <meta property="og:title" content="BFC Consultora | Experiencia real en transporte, aplicada a la operación" />
+  <meta property="og:description" content="Firma especializada en consultoría operacional para empresas de transporte en la industria minera e industrial." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1a3a52" />
+  <title>BFC Consultora | Consultoría Operacional en Transporte Minero · Chile</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="wave-canvas" aria-hidden="true"></canvas>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+
+      <a href="#inicio" class="navbar__logo" aria-label="BFC Consultora — ir al inicio">
+        <img src="images/logo-bfc.svg" alt="BFC Consultores" class="logo__img" />
+      </a>
+
+      <nav class="navbar__nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="#inicio"   class="nav__link">Inicio</a></li>
+          <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+          <li><a href="#equipo" class="nav__link">Equipo</a></li>
+          <li><a href="#servicios" class="nav__link">Servicios</a></li>
+          <li><a href="#porque-bfc" class="nav__link">Por qué BFC</a></li>
+          <li><a href="#contacto" class="nav__link nav__link--cta">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-label="Presentación principal">
+      <div class="hero__media">
+        <img src="images/hero-bg.jpg" alt="Operación de transporte minero en terreno" id="hero-bg-image" loading="eager" fetchpriority="high" />
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+      <svg class="hero__rings" viewBox="0 0 700 700" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="350" cy="350" r="60"/>
+        <circle cx="350" cy="350" r="60"/>
+        <circle cx="350" cy="350" r="60"/>
+        <circle cx="350" cy="350" r="60"/>
+      </svg>
+      <div class="container hero__content">
+        <p class="hero__eyebrow" id="hero-eyebrow">Consultoría Operacional · I Región, Chile</p>
+        <h1 class="hero__title" id="hero-title">
+          Experiencia real<br />en transporte minero,<br />aplicada a su operación.
+        </h1>
+        <p class="hero__subtitle" id="hero-subtitle">
+          Formamos, diagnosticamos y optimizamos empresas de transporte en la industria minera e industrial. No desde la academia — desde el terreno.
+        </p>
+        <div class="hero__actions">
+          <a href="#contacto" class="btn btn--gold" id="hero-cta-primary">Solicitar diagnóstico</a>
+          <a href="#servicios" class="btn btn--outline-white" id="hero-cta-secondary">Ver servicios</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+    <section class="about" id="nosotros" aria-label="Sobre BFC Consultora">
+      <div class="container about__inner">
+
+        <div class="about__content">
+          <p class="eyebrow eyebrow--gold" id="about-eyebrow">Quiénes somos</p>
+          <h2 class="section-title" id="about-title">No somos consultores de escritorio. Somos operadores.</h2>
+          <p class="about__lead" id="about-lead">
+            BFC Consultora es una firma especializada en consultoría operacional para empresas de transporte, con foco en la industria minera e industrial.
+          </p>
+          <p class="about__body" id="about-body">
+            Nuestros profesionales han ocupado roles reales: administrativos, supervisores, administradores de contrato, jefaturas operacionales y gerencias de servicio. Esa trayectoria completa — construida en terreno, no en aula — es lo que ponemos al servicio de su empresa.
+          </p>
+          <p class="about__body" id="about-body-2">
+            Operamos principalmente en la I Región, con experiencia en faenas mineras y contratos de transporte de alta exigencia operacional. Conocemos los problemas porque los vivimos.
+          </p>
+          <a href="#contacto" class="btn btn--navy" id="about-cta">Hablar con un especialista</a>
+        </div>
+
+        <div class="about__stats" aria-label="Estadísticas de BFC Consultora" data-stagger>
+          <div class="stat" data-reveal>
+            <span class="stat__number" id="stat-1-number">+15</span>
+            <span class="stat__unit"   id="stat-1-unit">años</span>
+            <p class="stat__label"     id="stat-1-label">de experiencia operacional en terreno</p>
+          </div>
+          <div class="stat" data-reveal>
+            <span class="stat__number" id="stat-2-number">+40</span>
+            <span class="stat__unit"   id="stat-2-unit">contratos</span>
+            <p class="stat__label"     id="stat-2-label">gestionados en minería e industria</p>
+          </div>
+          <div class="stat" data-reveal>
+            <span class="stat__number" id="stat-3-number">6</span>
+            <span class="stat__unit"   id="stat-3-unit">servicios</span>
+            <p class="stat__label"     id="stat-3-label">especializados en transporte operacional</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section class="team" id="equipo" aria-label="Nuestro equipo">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="eyebrow eyebrow--gold">Nuestro Equipo</p>
+          <h2 class="section-title">Profesionales con experiencia real en terreno</h2>
+          <p class="section-sub">
+            Nuestro equipo está conformado por profesionales con experiencia en distintos niveles de la operación — desde roles administrativos hasta gerencias de servicio. No consultores de escritorio: operadores que conocen los problemas porque los vivieron.
+          </p>
+        </header>
+        <div class="team__grid" id="team-grid" aria-live="polite">
+          <!-- Cargado dinámicamente desde _data/content.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="services" id="servicios" aria-label="Servicios de BFC Consultora">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="eyebrow eyebrow--gold" id="services-eyebrow">Lo que hacemos</p>
+          <h2 class="section-title" id="services-title">Nuestros Servicios</h2>
+          <p class="section-sub" id="services-sub">
+            Cada servicio nace de problemáticas reales que hemos enfrentado y resuelto en operación. Sin teoría. Con método.
+          </p>
+        </header>
+        <div class="services__grid" id="services-grid" aria-live="polite">
+          <!-- Cargado dinámicamente desde _data/content.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ BFC -->
+    <section class="why" id="porque-bfc" aria-label="Por qué elegir BFC Consultora">
+      <svg class="why__bg-rings" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="300" cy="300" r="50"/>
+        <circle cx="300" cy="300" r="50"/>
+        <circle cx="300" cy="300" r="50"/>
+        <circle cx="300" cy="300" r="50"/>
+      </svg>
+      <div class="container">
+        <header class="section-header section-header--center" data-reveal>
+          <p class="eyebrow eyebrow--gold-dark" id="why-eyebrow">Nuestro diferencial</p>
+          <h2 class="section-title section-title--light" id="why-title">Por qué BFC Consultora</h2>
+          <p class="section-sub section-sub--light" id="why-sub">
+            Otras consultoras entregan informes. Nosotros entregamos resultados operacionales medibles.
+          </p>
+        </header>
+        <div class="why__grid" data-stagger>
+
+          <article class="why__card" data-reveal>
+            <div class="why__card-number">01</div>
+            <h3 class="why__card-title" id="why-1-title">Experiencia real de terreno</h3>
+            <p class="why__card-body" id="why-1-body">
+              Hemos gestionado flotas, administrado contratos mineros y liderado equipos operacionales. Sabemos lo que enfrenta su operación porque lo vivimos.
+            </p>
+          </article>
+
+          <article class="why__card" data-reveal>
+            <div class="why__card-number">02</div>
+            <h3 class="why__card-title" id="why-2-title">Especialización en minería</h3>
+            <p class="why__card-body" id="why-2-body">
+              Nos especializamos en transporte para la industria minera. Conocemos los estándares, las exigencias y las particularidades de operar con mandantes mineros.
+            </p>
+          </article>
+
+          <article class="why__card" data-reveal>
+            <div class="why__card-number">03</div>
+            <h3 class="why__card-title" id="why-3-title">Resultados medibles</h3>
+            <p class="why__card-body" id="why-3-body">
+              Cada intervención termina con indicadores concretos. No entregamos un informe y nos retiramos — acompañamos hasta verificar los resultados.
+            </p>
+          </article>
+
+          <article class="why__card" data-reveal>
+            <div class="why__card-number">04</div>
+            <h3 class="why__card-title" id="why-4-title">Trayectoria completa</h3>
+            <p class="why__card-body" id="why-4-body">
+              Desde roles administrativos hasta gerencias operacionales. Esa visión transversal de la operación es lo que nos permite identificar problemas que otros no ven.
+            </p>
+          </article>
+
+          <article class="why__card" data-reveal>
+            <div class="why__card-number">05</div>
+            <h3 class="why__card-title" id="why-5-title">Sin jerga de consultoría</h3>
+            <p class="why__card-body" id="why-5-body">
+              Hablamos el lenguaje de la operación. Nuestras propuestas son directas, aplicables y entendidas por quien las tiene que ejecutar en terreno.
+            </p>
+          </article>
+
+          <article class="why__card" data-reveal>
+            <div class="why__card-number">06</div>
+            <h3 class="why__card-title" id="why-6-title">Diagnóstico sin costo inicial</h3>
+            <p class="why__card-body" id="why-6-body">
+              Ofrecemos un diagnóstico inicial sin costo para que conozca exactamente en qué estado está su operación antes de comprometerse con cualquier servicio.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA CENTRAL -->
+    <section class="cta-strip" id="cta-central" aria-label="Solicitar diagnóstico">
+      <div class="cta-strip__bg">
+        <img src="images/cta-bg.jpg" alt="Supervisión de flota en faena minera" loading="lazy" />
+        <div class="cta-strip__overlay" aria-hidden="true"></div>
+      <div class="cta-strip__ripple" aria-hidden="true">
+        <svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="400" cy="400" r="20"/>
+          <circle cx="400" cy="400" r="20"/>
+          <circle cx="400" cy="400" r="20"/>
+        </svg>
+      </div>
+  </div>
+      <div class="container cta-strip__content">
+        <h2 class="cta-strip__title" id="cta-title">¿Su operación necesita mejorar?</h2>
+        <p class="cta-strip__sub" id="cta-sub">Un diagnóstico inicial sin costo le dice exactamente dónde está y qué puede mejorar.</p>
+        <a href="#contacto" class="btn btn--gold btn--large" id="cta-btn">Solicitar diagnóstico gratuito</a>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto" aria-label="Formulario de contacto">
+      <div class="container contact__inner">
+
+        <div class="contact__info">
+          <p class="eyebrow eyebrow--gold" id="contact-eyebrow">Contacto</p>
+          <h2 class="section-title" id="contact-title">Hablemos de su operación</h2>
+          <p class="contact__body" id="contact-body">
+            Complete el formulario y un especialista de BFC Consultora se comunicará con usted en menos de 24 horas hábiles.
+          </p>
+          <ul class="contact__list" aria-label="Información de contacto">
+            <li class="contact__item">
+              <span class="contact__item-label">Correo</span>
+              <a href="mailto:contacto@bfcconsultora.cl" class="contact__item-value" id="contact-email">contacto@bfcconsultora.cl</a>
+            </li>
+            <li class="contact__item">
+              <span class="contact__item-label">Teléfono</span>
+              <a href="tel:+56912345678" class="contact__item-value" id="contact-phone">+56 9 1234 5678</a>
+            </li>
+            <li class="contact__item">
+              <span class="contact__item-label">Región</span>
+              <span class="contact__item-value" id="contact-location">I Región — Chile</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form" id="contact-form" novalidate aria-label="Formulario de solicitud de servicio">
+          <div class="form-row form-row--2">
+            <div class="form-group">
+              <label class="form-label" for="f-nombre">Nombre completo <abbr title="requerido">*</abbr></label>
+              <input class="form-input" type="text"  id="f-nombre"  name="nombre"  placeholder="Juan Pérez"           required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-empresa">Empresa <abbr title="requerido">*</abbr></label>
+              <input class="form-input" type="text"  id="f-empresa" name="empresa" placeholder="Empresa S.A."         required autocomplete="organization" />
+            </div>
+          </div>
+          <div class="form-row form-row--2">
+            <div class="form-group">
+              <label class="form-label" for="f-cargo">Cargo <abbr title="requerido">*</abbr></label>
+              <input class="form-input" type="text"  id="f-cargo"   name="cargo"   placeholder="Administrador de Contrato" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-telefono">Teléfono</label>
+              <input class="form-input" type="tel"   id="f-telefono" name="telefono" placeholder="+56 9 XXXX XXXX"    autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="f-email">Correo electrónico <abbr title="requerido">*</abbr></label>
+              <input class="form-input" type="email" id="f-email"   name="correo"  placeholder="juan@empresa.cl"     required autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="f-servicio">Servicio requerido <abbr title="requerido">*</abbr></label>
+              <select class="form-select" id="f-servicio" name="servicio" required>
+                <option value="" disabled selected>Seleccione un servicio</option>
+                <option value="capacitacion">Capacitación de Líneas de Mando</option>
+                <option value="diagnostico">Diagnóstico Operacional</option>
+                <option value="licitaciones">Asesoría en Licitaciones</option>
+                <option value="contratos">Optimización de Contratos</option>
+                <option value="auditoria">Auditorías Operacionales en Terreno</option>
+                <option value="kpi">Desarrollo de KPI Operacional</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="f-mensaje">Descripción de la necesidad <abbr title="requerido">*</abbr></label>
+              <textarea class="form-textarea" id="f-mensaje" name="mensaje" rows="5" placeholder="Describa su situación operacional o lo que necesita resolver..." required></textarea>
+            </div>
+          </div>
+          <div class="form-row">
+            <button class="btn btn--gold btn--full" type="submit" id="form-submit">Enviar solicitud</button>
+          </div>
+          <p class="form-note">Sus datos son confidenciales y no serán compartidos con terceros.</p>
+          <div class="form-status" id="form-status" role="alert" aria-live="assertive"></div>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <a href="#inicio" class="navbar__logo footer__logo" aria-label="BFC Consultora — inicio">
+          <img src="images/logo-bfc.svg" alt="BFC Consultores" class="logo__img logo__img--footer" />
+        </a>
+        <p class="footer__slogan" id="footer-slogan">Experiencia real en transporte,<br />aplicada a la operación.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <h3 class="footer__heading">Navegación</h3>
+        <ul class="footer__list">
+          <li><a href="#inicio"     class="footer__link">Inicio</a></li>
+          <li><a href="#nosotros"   class="footer__link">Nosotros</a></li>
+          <li><a href="#equipo"     class="footer__link">Equipo</a></li>
+          <li><a href="#servicios"  class="footer__link">Servicios</a></li>
+          <li><a href="#porque-bfc" class="footer__link">Por qué BFC</a></li>
+          <li><a href="#contacto"   class="footer__link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__services">
+        <h3 class="footer__heading">Servicios</h3>
+        <ul class="footer__list">
+          <li><a href="#contacto" class="footer__link">Capacitación Operacional</a></li>
+          <li><a href="#contacto" class="footer__link">Diagnóstico Operacional</a></li>
+          <li><a href="#contacto" class="footer__link">Asesoría en Licitaciones</a></li>
+          <li><a href="#contacto" class="footer__link">Optimización de Contratos</a></li>
+          <li><a href="#contacto" class="footer__link">Auditorías en Terreno</a></li>
+          <li><a href="#contacto" class="footer__link">KPI Operacional</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__contact">
+        <h3 class="footer__heading">Contacto</h3>
+        <ul class="footer__list">
+          <li><a href="mailto:contacto@bfcconsultora.cl" class="footer__link" id="footer-email">contacto@bfcconsultora.cl</a></li>
+          <li><a href="tel:+56912345678"                 class="footer__link" id="footer-phone">+56 9 1234 5678</a></li>
+          <li><span class="footer__link" id="footer-location">I Región — Chile</span></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy" id="footer-copy">&copy; 2025 BFC Consultora. Todos los derechos reservados.</p>
+        <p class="footer__legal">Consultoría operacional en transporte minero · I Región, Chile</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

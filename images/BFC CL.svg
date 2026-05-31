@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358.58 180.03">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-2 {
+        font-size: 37.33px;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5 {
+        fill: #cc9d40;
+      }
+
+      .cls-2, .cls-5 {
+        font-family: Loew-Bold, Loew;
+        font-weight: 700;
+      }
+
+      .cls-6 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-4 {
+        font-family: Radial-Regular, Radial;
+        font-size: 144.61px;
+      }
+
+      .cls-5 {
+        font-size: 107.42px;
+      }
+
+      .cls-7 {
+        letter-spacing: -.02em;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <g>
+      <text class="cls-4" transform="translate(0 144.06)"><tspan x="0" y="0">B</tspan></text>
+      <text class="cls-2" transform="translate(133.38 142.8)"><tspan x="0" y="0">consul</tspan><tspan class="cls-1" x="124.28" y="0">t</tspan><tspan x="139.81" y="0">o</tspan><tspan class="cls-6" x="164.42" y="0">r</tspan><tspan x="179.5" y="0">es</tspan></text>
+      <text class="cls-5" transform="translate(125.9 104.8)"><tspan x="0" y="0">B</tspan><tspan class="cls-7" x="80.78" y="0">F</tspan><tspan x="149.32" y="0">C</tspan></text>
+      <path class="cls-3" d="m106.6,29.26v98.83c0,4.54-.18,9.12,0,13.65,0,.06,0,.12,0,.19,0,2.41,3.75,2.42,3.75,0V43.09c0-4.54.18-9.12,0-13.65,0-.06,0-.12,0-.19,0-2.41-3.75-2.42-3.75,0h0Z"/>
+    </g>
+  </g>
+</svg>

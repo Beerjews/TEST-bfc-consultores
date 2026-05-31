@@ -1,0 +1,77 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+locale: "es"
+
+collections:
+  - name: "brand"
+    label: "Textos del sitio"
+    files:
+      - name: "brand"
+        label: "Configuración general"
+        file: "_data/content.json"
+        fields:
+          - label: "Brand"
+            name: "brand"
+            widget: "object"
+            fields:
+              - { label: "Logo — nombre",       name: logoName,    widget: string }
+              - { label: "Logo — subtexto",     name: logoTagline, widget: string }
+              - { label: "Título del sitio",    name: siteTitle,   widget: string }
+              - { label: "Slogan",              name: slogan,      widget: string }
+              - { label: "Hero — eyebrow",      name: heroEyebrow, widget: string }
+              - { label: "Hero — título",       name: heroTitle,   widget: string }
+              - { label: "Hero — subtítulo",    name: heroSubtitle, widget: text }
+              - { label: "Nosotros — título",   name: aboutTitle,  widget: string }
+              - { label: "Nosotros — lead",     name: aboutLead,   widget: text }
+              - { label: "Nosotros — cuerpo 1", name: aboutBody,   widget: text }
+              - { label: "Nosotros — cuerpo 2", name: aboutBody2,  widget: text }
+              - { label: "Estadística 1 — número", name: stat1Number, widget: string }
+              - { label: "Estadística 1 — unidad", name: stat1Unit,   widget: string }
+              - { label: "Estadística 1 — label",  name: stat1Label,  widget: string }
+              - { label: "Estadística 2 — número", name: stat2Number, widget: string }
+              - { label: "Estadística 2 — unidad", name: stat2Unit,   widget: string }
+              - { label: "Estadística 2 — label",  name: stat2Label,  widget: string }
+              - { label: "Estadística 3 — número", name: stat3Number, widget: string }
+              - { label: "Estadística 3 — unidad", name: stat3Unit,   widget: string }
+              - { label: "Estadística 3 — label",  name: stat3Label,  widget: string }
+              - { label: "Correo",      name: email,      widget: string }
+              - { label: "Teléfono",   name: phone,      widget: string }
+              - { label: "Ubicación",  name: location,   widget: string }
+              - { label: "Copyright",  name: footerCopy, widget: string }
+
+  - name: "services"
+    label: "Servicios"
+    files:
+      - name: "services"
+        label: "Lista de servicios"
+        file: "_data/content.json"
+        fields:
+          - label: "Servicios"
+            name: "services"
+            widget: "list"
+            fields:
+              - { label: "ID",          name: id,          widget: string }
+              - { label: "Título",      name: title,       widget: string }
+              - { label: "Descripción", name: description, widget: text }
+              - { label: "Imagen",      name: image,       widget: image, required: false }
+
+  - name: "cases"
+    label: "Casos de experiencia"
+    files:
+      - name: "cases"
+        label: "Lista de casos"
+        file: "_data/content.json"
+        fields:
+          - label: "Casos"
+            name: "cases"
+            widget: "list"
+            fields:
+              - { label: "ID",        name: id,     widget: string }
+              - { label: "Título",    name: title,  widget: string }
+              - { label: "Resultado", name: result, widget: text }
+              - { label: "Imagen",    name: image,  widget: image, required: false }

@@ -1,0 +1,103 @@
+{
+  "brand": {
+    "logoName":    "BFC",
+    "logoTagline": "consultores",
+    "siteTitle":   "BFC Consultora | Consultoría Operacional en Transporte Minero · Chile",
+    "slogan":      "Experiencia real en transporte, aplicada a la operación.",
+    "heroEyebrow": "Consultoría Operacional · I Región, Chile",
+    "heroTitle":   "Experiencia real en transporte minero, aplicada a su operación.",
+    "heroSubtitle": "Formamos, diagnosticamos y optimizamos empresas de transporte en la industria minera e industrial. No desde la academia — desde el terreno.",
+    "aboutTitle":  "No somos consultores de escritorio. Somos operadores.",
+    "aboutLead":   "BFC Consultora es una firma especializada en consultoría operacional para empresas de transporte, con foco en la industria minera e industrial.",
+    "aboutBody":   "Nuestros profesionales han ocupado roles reales: administrativos, supervisores, administradores de contrato, jefaturas operacionales y gerencias de servicio. Esa trayectoria completa — construida en terreno, no en aula — es lo que ponemos al servicio de su empresa.",
+    "aboutBody2":  "Operamos principalmente en la I Región, con experiencia en faenas mineras y contratos de transporte de alta exigencia operacional. Conocemos los problemas porque los vivimos.",
+    "stat1Number": "+15",
+    "stat1Unit":   "años",
+    "stat1Label":  "de experiencia operacional en terreno",
+    "stat2Number": "+40",
+    "stat2Unit":   "contratos",
+    "stat2Label":  "gestionados en minería e industria",
+    "stat3Number": "6",
+    "stat3Unit":   "servicios",
+    "stat3Label":  "especializados en transporte operacional",
+    "email":       "contacto@bfcconsultora.cl",
+    "phone":       "+56 9 1234 5678",
+    "location":    "I Región — Chile",
+    "footerCopy":  "© 2025 BFC Consultora. Todos los derechos reservados."
+  },
+
+  "services": [
+    {
+      "id":          "1",
+      "title":       "Capacitación de Líneas de Mando en Transporte",
+      "description": "Formación práctica para supervisores, administradores de contrato y jefaturas operacionales. Contenidos basados en situaciones reales de la operación minera e industrial.",
+      "image":       "images/servicio-capacitacion.jpg"
+    },
+    {
+      "id":          "2",
+      "title":       "Diagnóstico Operacional de Empresas de Transporte",
+      "description": "Análisis integral de procesos internos: seguridad, gestión, mantenimiento y planificación. Identificamos brechas con criterio operacional, no académico.",
+      "image":       "images/servicio-diagnostico.jpg"
+    },
+    {
+      "id":          "3",
+      "title":       "Asesoría en Licitaciones de Transporte",
+      "description": "Evaluación de propuestas y contratos con mandantes mineros. Análisis técnico y operacional para competir con ventaja real en cada proceso licitatorio.",
+      "image":       "images/servicio-licitaciones.jpg"
+    },
+    {
+      "id":          "4",
+      "title":       "Optimización de Gestión de Contratos",
+      "description": "Mejora del control operacional e indicadores. Control de KPIs, cumplimiento y gestión activa del servicio contratado para proteger su posición contractual.",
+      "image":       "images/servicio-contratos.jpg"
+    },
+    {
+      "id":          "5",
+      "title":       "Auditorías Operacionales en Terreno",
+      "description": "Evaluación directa de la operación real: seguridad, flota, conducta operacional y gestión administrativa. Sin filtros, con criterio de quien ha operado.",
+      "image":       "images/servicio-auditoria.jpg"
+    },
+    {
+      "id":          "6",
+      "title":       "Desarrollo de Modelos de Control y KPI Operacional",
+      "description": "Diseño de indicadores de desempeño y dashboards para el control real y continuo de la operación. Datos que se usan para decidir, no para reportar.",
+      "image":       "images/servicio-kpi.jpg"
+    }
+  ],
+
+  "team": [
+    {
+      "name":        "Juan Pérez",
+      "role":        "Consultor Senior — Operaciones de Transporte",
+      "description": "Más de 15 años en operaciones mineras de gran escala. Ha liderado equipos de transporte en faenas de la I y II Región, con experiencia directa en diagnóstico operacional, gestión de flota y supervisión de contratos con mandantes mineros.",
+      "image":       "images/team-1.jpg"
+    },
+    {
+      "name":        "María González",
+      "role":        "Especialista en Gestión de Contratos",
+      "description": "Amplia experiencia en administración de contratos mineros complejos. Ha optimizado procesos de control de KPIs y supervisado licitaciones de transporte en operaciones de alta exigencia. Experta en negociación con mandantes y cumplimiento contractual.",
+      "image":       "images/team-2.jpg"
+    }
+  ],
+
+  "cases": [
+    {
+      "id":      "1",
+      "title":   "Reducción de costos en flota de transporte minero",
+      "result":  "Diagnóstico en terreno que identificó ineficiencias de ruta y planificación, logrando una reducción del 18% en costos operacionales en 90 días.",
+      "image":   "images/caso-flota.jpg"
+    },
+    {
+      "id":      "2",
+      "title":   "Reestructuración de contrato de transporte industrial",
+      "result":  "Revisión de KPIs contractuales que permitió renegociar condiciones con el mandante y mejorar el margen operacional en un 12%.",
+      "image":   "images/caso-contrato.jpg"
+    },
+    {
+      "id":      "3",
+      "title":   "Programa de capacitación para líneas de mando",
+      "result":  "Capacitación de 34 supervisores y administradores con mejora medible en indicadores de seguridad y cumplimiento de planificación.",
+      "image":   "images/caso-capacitacion.jpg"
+    }
+  ]
+}

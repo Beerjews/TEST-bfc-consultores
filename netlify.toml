@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+# URLs limpias (sin .html) y sin slash final
+[[redirects]]
+  from = "/index"
+  to = "/"
+  status = 301
